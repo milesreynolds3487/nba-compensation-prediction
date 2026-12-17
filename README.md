@@ -19,9 +19,10 @@ An end-to-end machine learning and regression analysis in R forecasting NBA play
   - Random Forest
 
 ## Key Insights
-- Penalized redundant collinear metrics to isolate primary performance indicators tied to contract valuations.
-- Benchmarked predictive performance across models to determine optimal out-of-sample error reduction.
+- **Scoring leads compensation, but isn't the whole story:** Points per game showed the strongest correlation with salary (r = 0.73), ahead of assists (0.59), rebounds (0.50), and defensive stocks (0.49). Minutes played (0.64 with salary) was excluded from modeling due to heavy multicollinearity with scoring (0.87).
+- **Nonlinear modeling outperformed linear baselines:** A tuned Decision Tree (`tree_depth = 3`, `min_n = 11`) achieved the lowest 5-fold cross-validated RMSE (~$6.81M), beating Random Forest (~$7.15M), Lasso (~$7.29M), and Linear Regression (~$7.29M).
+- **Box score stats alone hit a ceiling:** Evaluated on the held-out test set, the finalized Decision Tree produced an RMSE of ~$8.07M (R² = 0.411), consistently underpredicting top earners—showing that factors like age, draft position, injury history, and contract timing drive a large share of NBA pay.
 
 ## Deliverables & Source Files
-- `Project HTML.html: Complete interactive technical report with data visualizations and diagnostic outputs.
+- `Project HTML.html`: Complete interactive technical report with data visualizations and diagnostic outputs.
 - `Project Rmd.Rmd`: Reproducible R Markdown analysis pipeline.
