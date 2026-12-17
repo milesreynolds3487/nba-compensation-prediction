@@ -23,5 +23,5 @@ An end-to-end machine learning and regression analysis in R forecasting NBA play
 - Benchmarked predictive performance across models to determine optimal out-of-sample error reduction.
 
 ## Deliverables & Source Files
-- `index.html` (or `NBA_Analysis.html`): Complete interactive technical report with data visualizations and diagnostic outputs.
-- `*.Rmd`: Reproducible R Markdown analysis pipeline.
+- `Project HTML.html: Complete interactive technical report with data visualizations and diagnostic outputs.
+- `Project Rmd.Rmd`: Reproducible R Markdown analysis pipeline.
